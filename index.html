@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Air Canvas Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- โหลดตัวช่วย Hand Tracking (MediaPipe) ของ Google เข้ามา -->
+    <script src="https://cdn.jsdelivr.net/npm/@mediapipe/camera_utils/camera_utils.js" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@mediapipe/control_utils/control_utils.js" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@mediapipe/drawing_utils/drawing_utils.js" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@mediapipe/hands/hands.js" crossorigin="anonymous"></script>
+</head>
+<body>
+    <div class="container">
+        <!-- ตัวรับภาพจากกล้อง Mac -->
+        <video class="input_video" autoplay playsinline style="display: none;"></video>
+        
+        <!-- กระดานใสๆ เอาไว้วาดรูปทับลงไป -->
+        <canvas class="output_canvas" width="1280" height="720"></canvas>
+    </div>
+
+    <!-- ลิงก์ไฟล์สคริปต์ของเรา -->
+    <script src="script.js"></script>
+</body>
+</html>

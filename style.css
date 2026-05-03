@@ -1,0 +1,18 @@
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #1a1a1a; /* พื้นหลังสีเข้มๆ ดูโปรๆ */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    overflow: hidden;
+}
+
+.output_canvas {
+    transform: scaleX(-1); /* โค้ดบรรทัดนี้สำคัญมาก! พลิกภาพให้เหมือนส่องกระจก */
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.8);
+    max-width: 100%;
+    max-height: 100vh;
+}
